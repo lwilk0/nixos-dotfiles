@@ -129,9 +129,7 @@ in {
       jdk21
       shfmt
       alejandra
-      prettierd
-      python312Full
-      python312Packages.pip 
+      prettierd 
       stdenv.cc.cc.lib     
     ]
     ++ [
