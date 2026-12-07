@@ -129,8 +129,8 @@ in {
       jdk21
       shfmt
       alejandra
-      prettierd 
-      stdenv.cc.cc.lib     
+      prettierd
+      stdenv.cc.cc.lib
     ]
     ++ [
       pkgs-unstable.rustc
