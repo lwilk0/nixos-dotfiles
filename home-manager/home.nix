@@ -36,14 +36,12 @@ in {
       btop
       discord
       vscodium
-      heroic
       nerd-fonts.jetbrains-mono
       xdg-utils
       gnome-keyring
       fastfetch
       blueman
       samba
-      nicotine-plus
       unzip
       libburn
       libisofs
@@ -61,7 +59,6 @@ in {
       noto-fonts-cjk-serif
       appimage-run
       xwayland-satellite
-      postman
       imagemagick
       libusb1
       freetube
