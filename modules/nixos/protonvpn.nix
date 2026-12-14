@@ -1,6 +1,6 @@
-{pkgs, ...}: {
+{pkgs-unstable, ...}: {
   networking.firewall.checkReversePath = "loose";
-  environment.systemPackages = with pkgs; [wireguard-tools proton-vpn];
+  environment.systemPackages = with pkgs-unstable; [wireguard-tools proton-vpn];
 
   security.polkit.extraConfig = ''
       polkit.addRule(function(action, subject) {
